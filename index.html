@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>웹 명함 | 최지빈</title>
+    <meta
+      name="description"
+      content="최지빈 — 국립공주대학교 지리학과. 연락처/이메일을 포함한 웹 명함."
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="wrap" id="app">
+      <section class="card" aria-label="웹 명함">
+        <header class="header">
+          <div class="avatar" aria-hidden="true">
+            <img src="./avatar.svg" alt="" />
+          </div>
+
+          <div class="title">
+            <h1 class="name">최지빈</h1>
+            <p class="role">국립공주대학교 지리학과</p>
+            <p class="tagline" id="tagline" data-text="지도를 읽고, 데이터를 해석합니다.">
+              지도를 읽고, 데이터를 해석합니다.
+            </p>
+          </div>
+        </header>
+
+        <div class="divider" role="presentation"></div>
+
+        <dl class="info" aria-label="연락처 정보">
+          <div class="row">
+            <dt>이메일</dt>
+            <dd>
+              <a class="link" href="mailto:wlqls2907@naver.com" id="emailLink"
+                >wlqls2907@naver.com</a
+              >
+              <button class="iconBtn" type="button" data-copy="wlqls2907@naver.com">
+                복사
+              </button>
+            </dd>
+          </div>
+          <div class="row">
+            <dt>전화</dt>
+            <dd>
+              <a class="link" href="tel:+821099082907" id="phoneLink">010-9908-2907</a>
+              <button class="iconBtn" type="button" data-copy="01099082907">복사</button>
+            </dd>
+          </div>
+        </dl>
+
+        <div class="actions" aria-label="빠른 액션">
+          <button class="btn" type="button" id="saveVCardBtn">연락처로 저장 (vCard)</button>
+          <button class="btn ghost" type="button" id="toggleThemeBtn" aria-pressed="false">
+            테마 전환
+          </button>
+        </div>
+
+        <p class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></p>
+      </section>
+
+      <footer class="footer">
+        <span class="muted">© <span id="year"></span> Jibin Choi</span>
+      </footer>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
